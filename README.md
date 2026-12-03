@@ -1,13 +1,20 @@
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img src="assets/logo.svg" alt="Setlist" width="256" height="84">
-  </picture>
-</h1>
+<p align="center">
+  <img src="assets/favicon.svg" width="96" height="96" alt="setlist icon: a prompt mark beside three lines">
+</p>
 
-Apple Music from your terminal, for you and your AI agents.
+<h1 align="center">setlist</h1>
 
-![Setlist in Ghostty: status with album art, a search, playing a track, and JSON output](docs/demo.gif)
+<p align="center"><b>Apple Music from your terminal, for you and your AI agents.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/platform-macOS-lightgrey" alt="Platform: macOS"></a>
+  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-server-55B8FF" alt="MCP server"></a>
+</p>
+
+<p align="center">
+  <img src="docs/demo.gif" width="760" alt="Setlist in Ghostty: status with album art, a search, playing a track, and JSON output">
+</p>
 
 Setlist plays, searches and tidies your Apple Music library from the command
 line. Every command prints readable output, or `--json` and `--plain` for
@@ -30,7 +37,7 @@ bun link
 The first command that controls Music.app makes macOS ask whether your terminal
 may control Music. Allow it.
 
-## Quick Start
+## Quick start
 
 ```bash
 setlist status                       # what's playing, with album art
@@ -46,7 +53,7 @@ setlist library audit                # duplicates, orphans, playlist shape
 setlist replay 2025                  # your year in music
 ```
 
-## Album Art
+## Album art
 
 `setlist status` draws the current track's artwork beside it in Ghostty, Kitty,
 iTerm2 and WezTerm. Other terminals, tmux, pipes, `--json` and `--plain` get
@@ -64,7 +71,7 @@ and genres, your top songs in order, the artists with the most songs among
 them, and your hours for every year since you joined. It needs the Apple Music
 sign-in described below.
 
-## Use It From an AI Assistant
+## Use it from an AI assistant
 
 `setlist mcp` runs an [MCP](https://modelcontextprotocol.io) server, so Claude
 Code, Claude Desktop, Cursor and other MCP apps can play music, search, read your
@@ -89,7 +96,7 @@ It uses the same engines as the command line; `setlist --engine native mcp`
 picks one. Reads are marked read-only, and removing tracks from a playlist is
 marked destructive.
 
-## For Scripts and Agents
+## For scripts and agents
 
 Every command has three output modes:
 
@@ -130,7 +137,7 @@ setlist config engine auto          # change the default
 setlist config storefront auto      # or a country code such as us or hk
 ```
 
-## Apple Music Catalog and Cloud Library
+## Apple Music catalog and cloud library
 
 Playback needs no sign-in. Catalog search and cloud-library reads need an
 Apple Music subscription and the `media-user-token` cookie from a browser signed
@@ -146,7 +153,7 @@ setlist auth clear
 The token is kept in the macOS Keychain under the `setlist` service, not in
 config files.
 
-## Library Gardening
+## Library gardening
 
 Setlist treats your library as a collection to look after, not just a list of
 tracks.
@@ -202,4 +209,4 @@ bun run build
 
 ## License
 
-MIT
+[MIT](LICENSE)
